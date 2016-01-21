@@ -3,3 +3,6 @@ sudo apt-get install virt-manager
 sudo apt-get install virtualbox-guest-dkms for virtual clipboard
 
 add public key to .ssh
+ssh-keygen
+ssh-copy-id -i ~/.ssh/id_rsa.pub remote-host
+ssh user@remote-host
