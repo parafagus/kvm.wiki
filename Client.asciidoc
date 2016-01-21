@@ -1,0 +1,3 @@
+sudo apt-get install virt-manager
+
+add public key to .ssh
